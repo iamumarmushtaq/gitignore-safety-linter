@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local settings
+/.env
+.env.local
+*.key
+id_rsa
+secrets.yaml
+
+# Keep the CA bundle in git
+*.pem
+!certs/*.pem

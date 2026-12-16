@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gitignore-safety-linter"
+version = "0.1.0"
+description = "Check that a repo's .gitignore really ignores secrets, keys and caches, using real gitignore rules."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["gitignore", "secrets", "git", "devsecops", "linter"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/gitignore-safety-linter"
+
+[project.scripts]
+gitignore-safety-linter = "gitignore_safety_linter:main"
+
+[tool.setuptools]
+py-modules = ["gitignore_safety_linter"]
